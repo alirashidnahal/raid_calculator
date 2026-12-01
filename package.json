@@ -38,7 +38,7 @@
         "vite": "^8.3.5"
     },
     "dependencies": {
-        "bootstrap": "^5.3.8",
+        "bootstrap": "^5.3.9",
         "vazirmatn": "^33.0.3"
     }
 }
